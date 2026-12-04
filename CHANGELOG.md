@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2.5.0-1.0.6 - 2026-12-04
+
+- Upgrade Kotlin to 2.5.0
+- Upgrade KSP to 2.3.15
+- Upgrade PF4J to 3.16.1
+
 ## 2.4.21-1.0.5.1 - 2026-11-11
 
 - Fix `FileAlreadyExistsException` when KSP runs multiple processing rounds 
